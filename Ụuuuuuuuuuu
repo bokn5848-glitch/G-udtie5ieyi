@@ -1,0 +1,49 @@
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/bokn5848-glitch/Banana11334/refs/heads/main/Luan14678')))()
+
+local Window = OrionLib:MakeWindow({Name = "banana", HidePremium = false, SaveConfig = true, ConfigFolder = "dxl_bf"})
+
+local Tab2 = Window:MakeTab({
+	Name = "Mod Client",
+	Icon = "rbxassetid://4483345998",
+	PremiumOnly = false
+})
+
+local Tab3 = Window:MakeTab({
+	Name = "script pvp cdvn",
+	Icon = "rbxassetid://4483345998",
+	PremiumOnly = false
+})
+
+Tab3:AddButton({
+	Name = "pvp cdvn",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/vesaulotxac9-collab/Xinvcl/refs/heads/main/primehehehe"))()
+end
+})
+
+Tab3:AddButton({
+	Name = "autu fam tiền🤑",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/ducanhhere/afk-fps-tool/main/script.lua"))()
+end
+})
+
+Tab3:AddButton({
+	Name = "không hoạt động",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+    
+end
+})
+
+Tab3:AddButton({
+	Name = "autu đánh boss",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/vesaulotxac9-collab/Haha/refs/heads/main/PrimePro"))()
+end
+})
+
+
